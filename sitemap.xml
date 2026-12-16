@@ -2,45 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/index.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/index_en.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/archive.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/archive_en.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/politics_index.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/politics_archive.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhpaeng81-crypto.github.io/Daily-insight/briefing_20261217.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/briefing_20261216.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>never</changefreq>
-    <priority>0.9</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/briefing_20261215.html</loc>
@@ -1441,10 +1447,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dhpaeng81-crypto.github.io/Daily-insight/briefing_en_20261217.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/briefing_en_20261216.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>never</changefreq>
-    <priority>0.9</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/briefing_en_20261215.html</loc>
@@ -2785,10 +2797,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dhpaeng81-crypto.github.io/Daily-insight/politics_20261217.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dhpaeng81-crypto.github.io/Daily-insight/politics_20261216.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/politics_20261215.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>never</changefreq>
-    <priority>0.9</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dhpaeng81-crypto.github.io/Daily-insight/politics_20261214.html</loc>
